@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{general/fragmentos :: head}"></head>
+
+<body>
+
+<header th:replace="~{general/fragmentos :: header}"></header>
+<aside th:replace="~{general/fragmentos :: sidebar}"></aside>
+
+<section class="py-5">
+
+    <div class="container-fluid">
+
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-dark mb-2">
+                <i class="fa-solid fa-gauge-high text-primary me-2"></i>
+                Panel de Administración
+            </h1>
+
+            <p class="lead text-muted">
+                Gestión Centralizada de Salas y Reuniones — Meeting Planner CR
+            </p>
+
+            <div class="mx-auto bg-primary rounded" style="height:4px;width:60px;"></div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+           
+            <div class="col-md-5">
+                <div class="card h-100 text-center">
+                    <div class="card-body p-5">
+
+                        <i class="fa-solid fa-door-open fa-3x text-primary mb-4"></i>
+
+                        <h4 class="fw-bold mb-3">Módulo de Salas</h4>
+
+                        <p class="text-muted mb-4">
+                            Administre el inventario de espacios físicos y sus capacidades.
+                        </p>
+
+                        <a th:href="@{/sala/listado}"
+                           class="btn btn-primary btn-lg px-4 fw-bold">
+                            Gestionar Salas
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-5">
+                <div class="card h-100 text-center">
+                    <div class="card-body p-5">
+
+                        <i class="fa-solid fa-calendar-check fa-3x text-success mb-4"></i>
+
+                        <h4 class="fw-bold mb-3">Módulo de Reuniones</h4>
+
+                        <p class="text-muted mb-4">
+                            Coordine agendas y reserve espacios sin conflictos.
+                        </p>
+
+                        <a th:href="@{/reunion/listado}"
+                           class="btn btn-success btn-lg px-4 fw-bold text-white">
+                            Programar Citas
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer th:replace="~{general/fragmentos :: footer}"></footer>
+
+</body>
+</html>

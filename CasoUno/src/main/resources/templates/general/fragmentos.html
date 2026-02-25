@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity6">
+
+<head th:fragment="head">
+    <title>Meeting Planner CR</title>
+    <meta charset="UTF-8"/>
+
+   
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/css/bootstrap.min.css}">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+    <link th:href="@{/css/estilos.css}" rel="stylesheet" type="text/css"/>
+</head>
+
+
+<body>
+
+
+<header th:fragment="header">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-5" th:href="@{/}">
+            <i class="fa-solid fa-laptop-code me-2 text-info"></i>
+            Meeting Planner
+        </a>
+
+       
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+      
+        <div class="collapse navbar-collapse" id="menuNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 fw-medium"
+                       th:href="@{/sala/listado}">
+                        <i class="fa-solid fa-door-open me-1"></i>
+                        Salas
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link px-3 fw-medium"
+                       th:href="@{/reunion/listado}">
+                        <i class="fa-solid fa-calendar-check me-1"></i>
+                        Reuniones
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </nav>
+</header>
+
+
+
+
+<aside th:fragment="sidebar">
+
+    <h5 class="fw-bold mb-3">Panel de Control</h5>
+
+    <p class="text-muted small">
+        Gestión eficiente de espacios y recursos corporativos.
+    </p>
+
+    <hr>
+
+    <div class="text-center text-secondary mt-5">
+        <i class="fa-solid fa-building-user fa-4x opacity-25"></i>
+    </div>
+
+</aside>
+
+
+
+  
+    <footer th:fragment="footer" class="text-center py-4 border-top bg-white">
+
+        <p class="mb-0 text-muted small">
+            © 2026 Meeting Planner CR | Gestión Interna de Salas
+        </p>
+
+    </footer>
+
+</body>
+</html>
